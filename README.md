@@ -18,6 +18,8 @@ Responsible for orchestration, policy enforcement, state reconciliation, and aut
 
 Data Plane (Multi-Region Kubernetes)
 Executes workloads, handles traffic, scaling, and runtime failures.
+<img width="947" height="618" alt="image" src="https://github.com/user-attachments/assets/74521b75-2208-43ef-b1e2-316618e45cb3" />
+
 
 ## High-Level Architecture Diagram
 flowchart LR
