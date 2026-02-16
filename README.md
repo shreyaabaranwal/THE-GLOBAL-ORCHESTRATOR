@@ -192,7 +192,7 @@ Kubernetes (Kind / Minikube)
 AWS CLI configured (for cloud rollout)
 
 1️⃣ Install GPO CLI
-
+https://github.com/shreyaabaranwal/THE-GLOBAL-ORCHESTRATOR.git
 cd gpo/platform/cli
 go build -o gpo-cli
 sudo mv gpo-cli /usr/local/bin/
