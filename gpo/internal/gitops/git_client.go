@@ -36,6 +36,10 @@ func (c *Client) WriteAndCommit(relativePath string, content []byte, commitMessa
 		return err
 	}
 
+	if err := c.runGit("push"); err != nil {
+		return err
+	}
+
 	return nil
 }
 
