@@ -12,5 +12,7 @@ var rootCmd = &cobra.Command{
 
 func Execute() error {
 	rootCmd.AddCommand(deployCmd)
+    rootCmd.AddCommand(infraCmd)
+
 	return rootCmd.Execute()
 }
