@@ -12,6 +12,13 @@ spec:
           - resources:
               kinds:
                 - Pod
+      exclude:
+        any:
+          - resources:
+              namespaces:
+                - vault
+                - kyverno
+                - kube-system
       validate:
         message: "CPU and memory resource limits are required."
         pattern:
