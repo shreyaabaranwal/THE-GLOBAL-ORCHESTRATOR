@@ -1,4 +1,3 @@
-
 package api
 
 import (
@@ -16,6 +15,7 @@ func NewServer(addr string) *Server {
 
 func (s *Server) Start() error {
 	mux := NewRouter()
+	handler := withCORS(mux)
 	log.Printf("control plane API listening on %s", s.addr)
-	return http.ListenAndServe(s.addr, mux)
+	return http.ListenAndServe(s.addr, handler)
 }
