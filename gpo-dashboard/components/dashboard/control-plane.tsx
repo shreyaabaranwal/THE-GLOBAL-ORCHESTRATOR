@@ -23,7 +23,7 @@ function SectionTitle({ icon: Icon, eyebrow, title, action }: { icon: typeof Act
   return <div className="section-title"><div className="section-title-main"><Icon size={15} /><div><span>{eyebrow}</span><h2>{title}</h2></div></div>{action && <button className="quiet-button">{action}<ChevronDown size={14} /></button>}</div>
 }
 
-function StatusPill({ children, tone = 'success' }: { children: React.ReactNode; tone?: 'success' | 'warning' | 'danger' | 'info' }) {
+function StatusPill({ children, tone = 'success' }: { children?: React.ReactNode; tone?: 'success' | 'warning' | 'danger' | 'info' }) {
   return <span className={`status-pill ${tone}`}><i />{children}</span>
 }
 
