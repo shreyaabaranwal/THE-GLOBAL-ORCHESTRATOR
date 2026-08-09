@@ -14,7 +14,9 @@ RUN CGO_ENABLED=0 GOOS=linux go build -o /gpo-server ./cmd/gpo-server
 # Stage 2: Run (minimal image, no Go toolchain)
 FROM alpine:3.19
 
-RUN apk add --no-cache ca-certificates
+RUN apk add --no-cache ca-certificates git && \
+    git config --system user.email "gpo-bot@example.com" && \
+    git config --system user.name "GPO Control Plane"
 
 COPY --from=builder /gpo-server /usr/local/bin/gpo-server
 
